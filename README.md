@@ -148,3 +148,13 @@ http://localhost:8000
   "message": "Exoplanet file processed successfully"
 }
 ```
+
+## Hugging face README
+---
+title: ExoHunter
+emoji: 🪐
+colorFrom: blue
+colorTo: green
+sdk: docker
+pinned: false
+---
